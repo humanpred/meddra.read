@@ -10,9 +10,12 @@ join_meddra(data)
 \item{data}{MedDRA source data from \code{read_meddra()}}
 }
 \value{
-A data.frame with the "soc_code", "soc_name", "soc_abbrev",
-"hlgt_code", "hlgt_name", "hlt_code", "hlt_name", "pt_code", "pt_name",
-"pt_soc_code", "llt_code", "llt_name", and "llt_currency"
+A data.frame with the \code{soc_code}, \code{soc_name}, \code{soc_abbrev},
+\code{hlgt_code}, \code{hlgt_name}, \code{hlt_code}, \code{hlt_name}, \code{pt_code}, \code{pt_name},
+\code{pt_soc_code}, \code{llt_code}, \code{llt_name}, \code{llt_currency}, and \code{primary_soc_fg}
+columns, with one row per Lowest Level Term and System Organ Class path.
+\code{primary_soc_fg} is \code{"Y"} when the row's System Organ Class is the primary
+one for the Preferred Term.
 }
 \description{
 Combine together all of the MedDRA terms into a single data.frame

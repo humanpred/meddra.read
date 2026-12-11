@@ -1,9 +1,12 @@
 #' Combine together all of the MedDRA terms into a single data.frame
 #'
 #' @param data MedDRA source data from `read_meddra()`
-#' @return A data.frame with the "soc_code", "soc_name", "soc_abbrev",
-#'   "hlgt_code", "hlgt_name", "hlt_code", "hlt_name", "pt_code", "pt_name",
-#'   "pt_soc_code", "llt_code", "llt_name", and "llt_currency"
+#' @return A data.frame with the `soc_code`, `soc_name`, `soc_abbrev`,
+#'   `hlgt_code`, `hlgt_name`, `hlt_code`, `hlt_name`, `pt_code`, `pt_name`,
+#'   `pt_soc_code`, `llt_code`, `llt_name`, `llt_currency`, and `primary_soc_fg`
+#'   columns, with one row per Lowest Level Term and System Organ Class path.
+#'   `primary_soc_fg` is `"Y"` when the row's System Organ Class is the primary
+#'   one for the Preferred Term.
 #' @examples
 #' # The package bundles a small fictional MedDRA dataset for illustration.
 #' # For real work, replace this with the path to your licensed MedDRA release.

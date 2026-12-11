@@ -1,4 +1,4 @@
-# meddra.read 0.0.1.9000
+# meddra.read 0.1.0
 
 * Add `join_smq()` to expand SMQ lists into one row per Lowest Level Term with
   the full MedDRA hierarchy attached, resolving sub-SMQ references and expanding
