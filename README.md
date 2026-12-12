@@ -19,7 +19,13 @@ files into a data.frame usable in R.
 
 ## Installation
 
-You can install the development version of meddra.read like so:
+Install the released version from CRAN:
+
+``` r
+install.packages("meddra.read")
+```
+
+or the development version from GitHub:
 
 ``` r
 remotes::install_github("humanpred/meddra.read")
@@ -35,4 +41,8 @@ publicly distributed.
 library(meddra.read)
 meddra_raw <- read_meddra("/path/to/meddra_dist")
 meddra_data <- join_meddra(meddra_raw)
+smq_data <- join_smq(meddra_raw)
 ```
+
+The package also bundles a small, fictional MedDRA-format dataset for
+trying it out: `system.file("example_meddra", package = "meddra.read")`.
