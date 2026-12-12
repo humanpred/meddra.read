@@ -8,7 +8,7 @@
 ## Citation
 
 Source:
-[`DESCRIPTION`](https://github.com/humanpred/meddra.read/blob/main/DESCRIPTION)
+[`DESCRIPTION`](https://github.com/humanpred/meddra.read/blob/v0.1.0/DESCRIPTION)
 
 Denney B (2026). *meddra.read: Load and Use 'MedDRA' Data for Clinical
 Trials*. R package version 0.1.0,
