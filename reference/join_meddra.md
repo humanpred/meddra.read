@@ -17,9 +17,12 @@ join_meddra(data)
 
 ## Value
 
-A data.frame with the "soc_code", "soc_name", "soc_abbrev", "hlgt_code",
-"hlgt_name", "hlt_code", "hlt_name", "pt_code", "pt_name",
-"pt_soc_code", "llt_code", "llt_name", and "llt_currency"
+A data.frame with the `soc_code`, `soc_name`, `soc_abbrev`, `hlgt_code`,
+`hlgt_name`, `hlt_code`, `hlt_name`, `pt_code`, `pt_name`,
+`pt_soc_code`, `llt_code`, `llt_name`, `llt_currency`, and
+`primary_soc_fg` columns, with one row per Lowest Level Term and System
+Organ Class path. `primary_soc_fg` is `"Y"` when the row's System Organ
+Class is the primary one for the Preferred Term.
 
 ## Examples
 
